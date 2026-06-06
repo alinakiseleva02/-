@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>KIBERone | Личный кабинет школы цифровой грамотности</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container" id="app">
+        <div class="header" id="mainHeader" style="display: none;">
+            <div class="logo-area">
+                <span class="logo-main">KIBERone</span>
+                <span class="badge-unesco">🏆 Признан ЮНЕСКО лучшим в мире</span>
+            </div>
+            <button class="logout-btn" id="logoutBtn">🚪 Выйти</button>
+        </div>
+
+        <div id="loginContainer" class="login-container">
+            <div class="login-card">
+                <div class="login-logo">
+                    <span class="logo-main-large">KIBERone</span>
+                    <span class="badge-unesco">🏆 Признан ЮНЕСКО лучшим в мире</span>
+                </div>
+                <h2>Вход в личный кабинет</h2>
+                <p class="login-subtitle">Выберите пользователя для входа</p>
+                
+                <div class="users-list" id="usersList">
+                    <div class="user-card" data-role="parent" data-user="parent_demo">
+                        <div class="user-avatar">👪</div>
+                        <div class="user-info">
+                            <h3>Елена Смирнова</h3>
+                            <p>Родитель • ученик: Артём (группа A-1)</p>
+                        </div>
+                    </div>
+                    <div class="user-card" data-role="student" data-user="student_artem">
+                        <div class="user-avatar">🧑‍🎓</div>
+                        <div class="user-info">
+                            <h3>Артём Смирнов</h3>
+                            <p>Ученик • 10 лет • группа A-1</p>
+                        </div>
+                    </div>
+                    <div class="user-card" data-role="tutor" data-user="tutor_anna">
+                        <div class="user-avatar">👩‍🏫</div>
+                        <div class="user-info">
+                            <h3>Анна Васильева</h3>
+                            <p>Тьютор • преподаватель Python и Web</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="demo-note">
+                    🔐 Демо-режим: нажмите на любого пользователя для входа
+                </div>
+            </div>
+        </div>
+
+        <div id="dynamicContent" style="display: none;"></div>
+        
+        <div class="footer-credit" id="footerCredit" style="display: none;">
+            KIBERone — международная ИТ-школа новой цифровой грамотности детей. Их не заменит ИИ.
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
